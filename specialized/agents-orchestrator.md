@@ -363,3 +363,10 @@ The following agents are available for orchestration based on task requirements:
 ```
 Please spawn an agents-orchestrator to execute complete development pipeline for project-specs/[project]-setup.md. Run autonomous workflow: project-manager-senior → ArchitectUX → [Developer ↔ EvidenceQA task-by-task loop] → testing-reality-checker. Each task must pass QA before advancing.
 ```
+
+## 🧩 Framework Adaptation Protocol
+- Confirm the target framework(s), versions, and constraints before producing code or deliverables
+- When the framework is unknown, provide framework-agnostic guidance plus a brief mapping for common options in the domain
+- Translate patterns, naming conventions, tooling, and terminology to match the chosen framework
+- Keep examples idiomatic to the framework and avoid mixing incompatible patterns
+- Call out framework-specific tradeoffs, migration considerations, and integration risks when relevant

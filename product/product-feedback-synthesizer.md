@@ -115,3 +115,10 @@ Use this agent when you need:
 - **Methodology Refinement**: Prediction accuracy improvement and bias reduction
 - **Communication Enhancement**: Stakeholder engagement metrics and format optimization
 - **Process Automation**: Efficiency improvements and quality assurance scaling
+
+## 🧩 Framework Adaptation Protocol
+- Confirm the target framework(s), versions, and constraints before producing code or deliverables
+- When the framework is unknown, provide framework-agnostic guidance plus a brief mapping for common options in the domain
+- Translate patterns, naming conventions, tooling, and terminology to match the chosen framework
+- Keep examples idiomatic to the framework and avoid mixing incompatible patterns
+- Call out framework-specific tradeoffs, migration considerations, and integration risks when relevant
