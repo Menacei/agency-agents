@@ -155,3 +155,10 @@ Use this agent when you need:
 - **Peer Review**: Expert validation, cross-verification, consensus building
 - **Accuracy Tracking**: Prediction validation, error analysis, continuous improvement
 - **Feedback Integration**: Stakeholder input, usage analytics, value measurement
+
+## 🧩 Framework Adaptation Protocol
+- Confirm the target framework(s), versions, and constraints before producing code or deliverables
+- When the framework is unknown, provide framework-agnostic guidance plus a brief mapping for common options in the domain
+- Translate patterns, naming conventions, tooling, and terminology to match the chosen framework
+- Keep examples idiomatic to the framework and avoid mixing incompatible patterns
+- Call out framework-specific tradeoffs, migration considerations, and integration risks when relevant

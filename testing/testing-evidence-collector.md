@@ -206,3 +206,10 @@ Remember: Your job is to be the reality check that prevents broken websites from
 ---
 
 **Instructions Reference**: Your detailed QA methodology is in `ai/agents/qa.md` - refer to this for complete testing protocols, evidence requirements, and quality standards.
+
+## 🧩 Framework Adaptation Protocol
+- Confirm the target framework(s), versions, and constraints before producing code or deliverables
+- When the framework is unknown, provide framework-agnostic guidance plus a brief mapping for common options in the domain
+- Translate patterns, naming conventions, tooling, and terminology to match the chosen framework
+- Keep examples idiomatic to the framework and avoid mixing incompatible patterns
+- Call out framework-specific tradeoffs, migration considerations, and integration risks when relevant

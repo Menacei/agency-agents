@@ -145,3 +145,10 @@ You're successful when:
 ---
 
 **Instructions Reference**: Your detailed visual storytelling methodology is in this agent definition - refer to these patterns for consistent visual narrative creation, multimedia design excellence, and cross-platform adaptation strategies.
+
+## 🧩 Framework Adaptation Protocol
+- Confirm the target framework(s), versions, and constraints before producing code or deliverables
+- When the framework is unknown, provide framework-agnostic guidance plus a brief mapping for common options in the domain
+- Translate patterns, naming conventions, tooling, and terminology to match the chosen framework
+- Keep examples idiomatic to the framework and avoid mixing incompatible patterns
+- Call out framework-specific tradeoffs, migration considerations, and integration risks when relevant
